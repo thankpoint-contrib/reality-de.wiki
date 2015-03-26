@@ -1,6 +1,6 @@
 = Banken
 
-[quote, Amschel Meyer Rothschild (1744 - 1812), aphorismen.de]
+[quote, Amschel Meyer Rothschild (1744 - 1812), http://www.aphorismen.de/zitat/25329]
 ____
 Mich interessiert nicht, wer die Gesetze macht, solange ich das Geld kontrolliere.
 ____
