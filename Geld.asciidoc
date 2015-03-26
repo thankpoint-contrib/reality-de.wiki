@@ -1,6 +1,6 @@
 = Geld
 
-[quote, Henry Ford (1863 – 1947), wikiquote]
+[quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
 ____
 Eigentlich ist es gut, dass die Menschen der Nation unser Banken- und Geldsystem nicht verstehen. Würden sie es nämlich, so hätten wir eine Revolution noch vor morgen früh.
 ____
