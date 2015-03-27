@@ -8,7 +8,7 @@
 * http://www.fairtrade-deutschland.de/[Fairtrade: Fairer Handel]
 * http://www.fairphone.com/[Fairphone: Faires Smartphone]
 * https://www.nager-it.de/[Nager-IT: Faire Computermaus]
-* hhttp://www.demeter.de/verbraucher/ueber-uns/demeter-markenzeichen[Demeter: echt Bio]
+* http://www.demeter.de/verbraucher/ueber-uns/demeter-markenzeichen[Demeter: echt Bio]
 * Bio-Kisten wie http://paradieschen.de/[Paradieschen]
 
 == Bücher
