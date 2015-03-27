@@ -1,6 +1,6 @@
 = Die Realität
 
-[quote, Johann Wolfgang von Goethe (1749 – 1832), http://www.goodreads.com/quotes/771490-niemand-ist-hoffnungsloser-versklavt-als-jene-die-f-lschlicherweise-glauben-frei]
+[quote, Johann Wolfgang von Goethe (1749 – 1832), http://www.goodreads.com/quotes/771490]
 ____
 Niemand ist hoffnungsloser versklavt als der, jene die fälschlicherweise glauben frei zu sein.
 ____
