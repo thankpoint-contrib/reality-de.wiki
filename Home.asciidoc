@@ -1,0 +1,26 @@
+= Die Realität
+
+[quote, Johann Wolfgang von Goethe (1749 – 1832), http://www.goodreads.com/quotes/771490]
+____
+Niemand ist hoffnungsloser versklavt als der, jene die fälschlicherweise glauben frei zu sein.
+____
+
+== Wahrheit?
+Sind Sie auf der Suche nach der Wahrheit? Dann kann Ihnen dieses Wiki weiterhelfen. 
+Aber Achtung Sie verlassen möglicherweise die "Matrix" und erwachen in einer traurigen Realität. Zum Glück bieten wir aber auch Antworten, was Sie konkret verändern und verbessern können.
+
+== Nutzung
+Um die Informationen aus diesem Wiki zu nutzen, verwenden Sie die Navigationsleiste rechts. Wählen Sie ein Thema aus und informieren Sie sich. 
+
+== Wikis
+Dieses Wiki gibt es in zwei Versionen:
+
+* Die https://github.com/thankpoint/reality-de/wiki[stabile Version] zum Lesen.
+* Die https://github.com/thankpoint-contrib/reality-de/wiki[Arbeitsversion] zum Editieren und Mitmachen.
+
+== Beiträge
+Ergänzungen und Verbesserungen zu diesem Wiki sind herzlich willkommen. Sie sollten jedoch folgende Aspekte beachten:
+
+* Ihre Beiträge stehen wie das gesamte Wiki unter der Creative Commons Lizenz für alle frei zur Verfügung (siehe Footer).
+* Ihre Beiträge sollten aufrichtig recherchiert sein.
+* Falls Sie größere Änderungen oder Ergänzungen umfangreicher Kapitel vorhaben, sollten Sie vorab Kontakt aufnehmen (über einen Issue).  
