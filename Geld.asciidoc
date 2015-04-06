@@ -1,0 +1,29 @@
+= Geld
+
+[quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
+____
+Eigentlich ist es gut, dass die Menschen der Nation unser Banken- und Geldsystem nicht verstehen. Würden sie es nämlich, so hätten wir eine Revolution noch vor morgen früh.
+____
+
+== Was ist Geld?
+Was ist eigentlich Geld? Geld ist so alltäglich und im Umgang so selbstverständlich, dass es kaum jemand hinterfragt und wirklich versteht.
+
+Geld als universelles Tauschmittel ist im Grunde eine geniale Erfindung. Das Problem an unserem Geldsystem ist aber, dass die Banken bei der Kreditvergabe Geld aus dem Nichts schaffen (Giralgeld oder Fiatgeld). In Gegenleistung verlangen die Banken aber reale Sachwerte als Sicherheiten. Falls das aus dem nichts geschaffene Geld nicht zurückbezahlt werden kann, behält die Bank die realen Sicherheiten ein. Hinzu kommt, dass der Schuldner für den Kredit Zinsen zahlen muss. Da aber unser gesamtes Geld nur durch Kredite entsteht, folgt, dass die Zinsen nur bezahlt werden können, indem wieder Kredite aufgenommen werden oder ein Mitmensch um sein Geld beraubt wird z.B. durch eine Insolvenz.
+
+== Videos
+Zur Veranschaulichung empfehlen wir folgende Videos:
+
+* https://www.youtube.com/watch?v=0VAJY0Oq6K8[Wie funktioniert Geld?]
+* https://www.youtube.com/watch?v=QBa3psgqTKc[Warum überall Geld fehlt?]
+* https://www.youtube.com/watch?v=2dwGwotrO1w[Andreas Popp (Dozent für Makroökonomie)]
+* https://www.youtube.com/watch?v=PSFqjB0Bzu8[Ich möchte so gerne wissen…]
+* https://www.youtube.com/watch?v=-zgnUgKsHRo[Bundestag: Wagenknecht zu Griechenland]
+* https://www.youtube.com/watch?v=QUn9agnYDNg[Bundestag: Gysi]
+* https://www.youtube.com/watch?v=1cUEDH6Qzj4[Rothschild]
+
+== Bücher
+Um sich ein kritisches Bild zum Thema Geld zu machen, empfehlen wir diese Bücher:
+
+* https://www.luebbe.de/eichborn/buecher/sachbuecher/der-crash-ist-die-loesung/id_3293364[Der Crash ist die Lösung]
+* http://shop.macht-steuert-wissen.de/[Die Jahrhunderlüge 1+2]
+* http://www.langelieder.de/lit-lietaer.html[Das Geld der Zukunft: Über die zerstörerische Wirkung unseres Geldsystems und Alternativen hierzu]
