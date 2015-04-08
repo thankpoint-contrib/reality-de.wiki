@@ -27,3 +27,10 @@ Um sich ein kritisches Bild zum Thema Geld zu machen, empfehlen wir diese Büche
 * https://www.luebbe.de/eichborn/buecher/sachbuecher/der-crash-ist-die-loesung/id_3293364[Der Crash ist die Lösung]
 * http://shop.macht-steuert-wissen.de/[Die Jahrhunderlüge 1+2]
 * http://www.langelieder.de/lit-lietaer.html[Das Geld der Zukunft: Über die zerstörerische Wirkung unseres Geldsystems und Alternativen hierzu]
+
+== Alternativen
+Es gibt einige Projekte, die Lösungen oder Lösungsansätze zum Thema Geld und Geldsystem anbieten. Hier eine Auswahl:
+
+* http://www.informationsgeld.info/[Info-money]
+* http://gradido.net/[Gradido]
+* https://github.com/thankpoint/thanks/wiki[ThankPoints]
