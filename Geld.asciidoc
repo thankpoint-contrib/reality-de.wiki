@@ -31,6 +31,6 @@ Um sich ein kritisches Bild zum Thema Geld zu machen, empfehlen wir diese Büche
 == Alternativen
 Es gibt einige Projekte, die Lösungen oder Lösungsansätze zum Thema Geld und Geldsystem anbieten. Hier eine Auswahl:
 
-* http://www.informationsgeld.info/[Info-money]
+* https://osbeee.com/ueber-osbeee/[OSBEE] und http://www.informationsgeld.info/[Info-money]
 * http://gradido.net/[Gradido]
 * https://github.com/thankpoint/thanks/wiki[ThankPoints]
