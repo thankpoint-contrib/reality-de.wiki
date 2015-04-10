@@ -7,14 +7,14 @@ ____
 
 Sie haben erkannt in was für einer Welt wir leben? Sie möchten wissen, wie sie selbst zur Verbesserung beitragen können?
 
-1. Denken Sie positiv! 
-1. Entscheiden Sie sich immer für den Frieden.
-1. Bilden Sie sich ihre eigene Meinung. Misstrauen Sie den Medien aber auch den "Verschwörern".
-1. Sprechen und diskutieren Sie mit anderen.
-1. Nutzen Sie ihre Stimme! Unterstützen Sie Petitionen z.B. bei https://www.campact.de/[Campact].
-1. Welchseln Sie ihre link:Bank[]
-1. Sie haben Match! Hinterfragen Sie wo Sie link:Konsum[einkaufen]. Kaufen Sie fair und regional.
-1. Es gibt viele gute Projekte, Ideen und Lösungen! Unterstützen Sie link:Geld#alternativen[alternative Währungen].
+* Denken Sie positiv! 
+* Entscheiden Sie sich immer für den Frieden.
+* Bilden Sie sich ihre eigene Meinung. Misstrauen Sie den Medien aber auch den "Verschwörern".
+* Sprechen und diskutieren Sie mit anderen.
+* Nutzen Sie ihre Stimme! Unterstützen Sie Petitionen z.B. bei https://www.campact.de/[Campact].
+* Welchseln Sie ihre link:Bank[]
+* Sie haben Match! Hinterfragen Sie wo Sie link:Konsum[einkaufen]. Kaufen Sie fair und regional.
+* Es gibt viele gute Projekte, Ideen und Lösungen! Unterstützen Sie link:Geld#alternativen[alternative Währungen].
 
 [quote, Bertold Brecht (1898 - 1956), http://gutezitate.com/zitat/167435]
 ____
