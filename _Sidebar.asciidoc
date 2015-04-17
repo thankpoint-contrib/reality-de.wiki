@@ -14,3 +14,4 @@
 * link:Umwelt[]
 * link:Organisationen[]
 * link:Positives[]
+* link:Manifest[]
