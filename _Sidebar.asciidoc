@@ -12,6 +12,7 @@
 * link:WTC[]
 * link:Konsum[]
 * link:Umwelt[]
+* link:Menschenrechte[]
 * link:Organisationen[]
 * link:Positives[]
 * link:Manifest[]
