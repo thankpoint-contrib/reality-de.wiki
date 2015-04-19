@@ -1,5 +1,8 @@
 = Umwelt
 
+:toc:
+toc::[]
+
 [quote, Cree Indianer, http://de.wikipedia.org/wiki/Weissagung_der_Cree]
 ____
 Erst wenn der letzte Baum gerodet, der letzte Fluss vergiftet, der letzte Fisch gefangen ist, werdet Ihr merken, dass man Geld nicht essen kann.
