@@ -1,3 +1,78 @@
 = USA
 
-Siehe https://github.com/thankpoint/reality-en/wiki/USA[amerikanische Geschichte].
+:toc:
+toc::[]
+
+Diese Seite beabsichtigt nicht anti-amerkanisch zu sein. Amerika ist ein großartiges Land mit wundervoller Natur und Millionen netter Menschen.
+
+== Geschichte der Amerikanischen Presidenten
+Hier kommt ein Auszug der amerikanischen Geschichte:
+
+=== 1816
+[quote, Thomas Jefferson (1743 - 1826), http://oll.libertyfund.org/quotes/187]
+____
+And I sincerely believe, with you, that banking establishments are more dangerous than standing armies; and that the principle of spending money to be paid by posterity, under the name of funding, is but swindling futurity on a large scale.
+____
+
+=== 1861
+Abraham Lincoln lässt eigene Dollar-Noten ("Greenback") drucken.
+
+=== 1864
+[quote, Abraham Lincoln (1809 - 1865), http://www.apfn.org/thewinds/library/money.html]
+____
+Die Geldmächte nutzen die Nation in Zeiten des Friedens aus und verschwören sich gegen sie in Zeiten der Not.
+Die Bankenmächte sind despotischer als eine Monarchie, unverschämter als Selbstherrschaft, egoistischer als Bürokratie.
+Sie prangern alle als Staatsfeinde an, die ihre Methoden in Frage stellen oder Licht auf ihre Verbrechen werfen.
+Ich habe zwei große Feinde, die südliche Armee vor mir und die Finanzinstitute im Rücken. Von beiden ist der im Rücken mein größter Feind.
+____
+
+=== 1865
+
+* 14.04.1865: Abraham Lincoln wird erschossen, sein Mörder (John W. Booth) flieht und wird ebenfalls bei seiner Verhaftung erschossen.
+* 15.04.1865: Andrew Johnson wird President
+* Johnson stellt den Greenback ein
+
+=== 1912
+
+* 05.11.1912: Wilson wird President. Er verspricht ein Geldsystem frei von der Herrschaft der internationalen Bankiers der Wall Street.
+
+=== 1913
+* 23.12.1913: Der Federal Reserve Act wird von President Wilson unterzeichnet (Bitte das Datum beachten, an dem gute Leute bei ihren Familien sind und nicht im Konkress)
+
+[quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
+____
+Dieser [Federal Reserve Act] etabliert das gigantischste Kartell auf Erden.
+Wenn President Woodrow Wilson dies unterzeichnet, wird die unsichtbare Regierung der Geldmacht legalisiert sein.
+[...] Das schlimmste legislative Verbrechen aller Zeiten wird durch dieses Gesetz verübt.
+____
+'''
+[quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
+____
+Eigentlich ist es gut, dass die Menschen der Nation unser Banken- und Geldsystem nicht verstehen. Würden sie es nämlich, so hätten wir eine Revolution noch vor morgen früh.
+____
+'''
+[quote, Louis T. McFadden (1876 - 1936), http://en.wikiquote.org/wiki/Federal_Reserve_System]
+____
+Herr Vorsitzender, wir haben in diesem Land ein der korruptesten Institutionen, die die Welt je kannte. Ich spreche von dem Federal Reserve Board und den Federal Reserve Banken. 
+Das Federal Reserve Board, ein staatliches Gremium, hat die Regierung der Vereinigten Staaten um genug Geld betrogen, um die Staatsschulden zu bezahlen. Die Plünderungen und die Ungerechtigkeiten des Federal Reserve Board und der Federal Reserve Banken, die zusammenarbeiten, haben dieses Land genug Geld gekostet um die Staatschulden vielfach zurückzuzahlen. Diese bösartige Einrichtung hat die Bürger der Vereinigten Staaten verarmt und ruiniert; hat sich selbst und praktisch die Regierung in den Bankrott getrieben. Sie haben dies durch Mängel am Gesetz und dem sie operieren erreicht, durch die Misswirtschaft dieses Gesetzes des Federal Reserve Board und durch die korrupten Praktiken der Geld-Geier, die es kontrollieren.
+____
+
+=== 1936
+
+* 03.10.1936: Lois T. McFadden stirbt unerwartet. Manche sagen, er wurde ermordet (http://www.examiner.com/article/the-assassination-of-louis-t-mcfadden) aber das kann auch eine Verschwörung sein.
+
+=== 1944
+
+* 22.06.1944: Bretton Woods: 45 Länder entwerfen und 22 von ihnen unterzeichnen ein Abkommen, um ihre Währungen mit fester Parität an den US-$ zu binden, begründeten den IWF, usw.
+
+=== 1963
+
+* 04.06.1963: John F. Kennedy unterzeichnet Executive Order 11110 ("Entmachtung der FED")
+* 4 Mio. United States Notes werden erzeugt
+* 22.11.1963: John F. Kennedy wurde erschossen, der (offizielle) Mörder wird ebenfalls getötet.
+* 22.11.1963: Lyndon B. Johnson wird President
+* Johnson stellt die "United States Notes" ein und hebt Executive Order 11110 auf.
+
+=== 1971
+
+* 15.08.1971: Nixon kündigt den Gold-Standard von Bretton Woods auf (einseitige Vertragskündigung)
