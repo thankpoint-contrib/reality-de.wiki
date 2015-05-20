@@ -34,3 +34,12 @@ Es gibt einige Projekte, die Lösungen oder Lösungsansätze zum Thema Geld und 
 * https://osbeee.com/ueber-osbeee/[OSBEE] und http://www.informationsgeld.info/[Info-money]
 * http://gradido.net/[Gradido]
 * https://github.com/thankpoint/thanks/wiki[ThankPoints]
+* http://en.wikipedia.org/wiki/Time-based_currency[Time-Dollar]
+* http://www.terratrc.org/[Terra]
+* http://de.wikipedia.org/wiki/SUCRE[SUCRE]
+
+== Tolle Projekte
+Es gibt viele Projekte, die zum Guten beitragen und Mut machen:
+
+* http://rollingjubilee.org/[Rolling Jubilee]
+* https://www.mein-grundeinkommen.de/[Mein Grundeinkommen]
