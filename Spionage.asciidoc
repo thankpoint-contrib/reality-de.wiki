@@ -23,3 +23,16 @@ Um sich ein kritisches Bild zum Thema Spionage zu machen, empfehlen wir diese B�
 Unbedingt sehenswert ist folgender Film:
 
 * https://citizenfourfilm.com/[citizenfour]
+
+== Links
+Folgende Links zum Thema sind sehr aufschlussreich:
+
+* http://www.heise.de/ct/artikel/NSA-Skandal-und-kein-Ende-Was-bisher-geschah-2753186.html[NSA Skandal: Was bisher geschah]
+* http://www.heise.de/newsticker/meldung/Von-Webradio-zu-Pornoseiten-Weltgroesste-Ueberwachungsmaschine-der-Briten-2826716.html[Weltgrößte Überwachungsmaschine der Briten]
+* http://www.heise.de/newsticker/meldung/NSA-GCHQ-Skandal-Massiver-Cyberangriff-auf-Belgacom-mit-hochentwickelter-Malware-1972194.html[NSA/GCHQ-Skandal: Massiver Cyberangriff auf Belgacom]
+* http://www.heise.de/newsticker/meldung/NSA-Skandal-Deutscher-Provider-wurde-gehackt-und-reagiert-bestuerzt-2391167.html[Deutscher Provider wurde gehackt]
+* http://www.heise.de/ct/ausgabe/2013-16-Wie-digitale-Kommunikation-belauscht-wird-2317919.html[Wie digitale Kommunikation belauscht wird]
+* http://www.heise.de/newsticker/meldung/30C3-Neue-tiefe-Einblicke-ins-Schreckenskabinett-der-NSA-2073078.html[Tiefe Einblicke ins Schreckenskabinett der NSA]
+* http://www.heise.de/ct/artikel/NSA-zwischen-James-Bond-und-Big-Brother-2558222.html[NSA zwischen James Bond und Big Brother]
+* http://www.heise.de/newsticker/meldung/Ex-Kanzleramtsmitarbeiter-BND-Routineaufklaerung-im-rechtlichen-Dunkelfeld-2836929.html[BND Routineaufklaerung im rechtlichen Dunkelfeld]
+* http://www.heise.de/newsticker/meldung/NSA-Skandal-Netzbetreiber-AT-T-ist-Liebling-des-US-Geheimdienstes-2779979.html[AT&T ist Liebling des US Geheimdienstes]
