@@ -46,6 +46,7 @@ Es gibt einige Projekte, die Lösungen oder Lösungsansätze zum Thema Geld und 
 * https://osbeee.com/ueber-osbeee/[OSBEE] und http://www.informationsgeld.info/[Info-money]
 * http://gradido.net/[Gradido]
 * https://github.com/thankpoint/thanks/wiki[ThankPoints]
+* http://www.vollgeld.de/[Vollgeld] (http://www.vollgeld-initiative.ch/[Schweizer Vollgeld Initiative])
 * http://en.wikipedia.org/wiki/Time-based_currency[Time-Dollar]
 * http://www.terratrc.org/[Terra]
 * http://de.wikipedia.org/wiki/SUCRE[SUCRE]
