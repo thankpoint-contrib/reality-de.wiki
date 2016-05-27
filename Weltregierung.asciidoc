@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Weltregierung?
 
 Wer regiert eigentlich die Welt?
