@@ -5,11 +5,11 @@ toc::[]
 
 Wer regiert eigentlich die Welt?
 Sind es die Präsidenten, Bundeskanzler und Politiker oder steht über diesen etwas noch mächtigeres?
-Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen.
+Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten Personen zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe ref:liste-einflussreicher-personen[Liste einflussreicher Personen]).
 
 == Bilderberger
 
-Die sogenannten https://de.wikipedia.org/wiki/Bilderberg-Konferenz[Bilderberger-Konferenzen] sind geheime Treffen von sehr einflußreichen Personen aus link:Politik[], Militär, Wirtschaft und link:Medien[]. Wenn etwas geheim ist, wird natürlich viel spekuliert. Fakt ist jedoch, dass so viel für die Geheimhaltung getan wurde und wird, dass man stutzig wird und mal genauer nachschauen sollte.
+Die sogenannten https://de.wikipedia.org/wiki/Bilderberg-Konferenz[Bilderberger-Konferenzen] sind geheime Treffen von sehr einflussreichen Personen aus link:Politik[], Militär, Wirtschaft und link:Medien[]. Wenn etwas geheim ist, wird natürlich viel spekuliert. Fakt ist jedoch, dass so viel für die Geheimhaltung getan wurde und wird, dass man stutzig wird und mal genauer nachschauen sollte.
 Hier mal einige Links zum Thema:
 
 * Artikel: http://www.deutschlandfunk.de/re-feudalisierung-und-privatisierung-der-macht.724.de.html?dram:article_id=99848[Deutschlandfunk: Re-Feudalisierung und Privatisierung der Macht?]
@@ -25,7 +25,7 @@ Die https://de.wikipedia.org/wiki/Atlantik-Br%C3%BCcke[Atlantik-Brücke] ist ein
 * Buch: http://www.kopp-verlag.de/Gekaufte-Journalisten.htm?websale8=kopp-verlag&pi=939100&ws_tp1=kw&ref=adg2015424&subref=dsa_buecher&gclid=CPu61LeD-8wCFfYy0wodbvsP7w[Gekaufte Journalisten]
 
 == Goldman Sachs
-Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldman Sachs] ist vertreten in allen wichtigen Finanzzentren der Welt. Sie war verwickelt in den http://www.focus.de/finanzen/banken/beim-eintritt-in-den-euro-goldman-sachs-kaschierte-griechische-schulden-nun-koennte-eine-klage-drohen_id_4810392.html[Betrug der Kaschierung griechischer Schulden für den EU-Beitritt] und ist hochgradig verstrickt mit Politikern und Wirtschaftsbossen. Hierzu einige Links:
+Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldman Sachs] ist vertreten in allen wichtigen Finanzzentren der Welt. Sie war verwickelt in den http://www.focus.de/finanzen/banken/beim-eintritt-in-den-euro-goldman-sachs-kaschierte-griechische-schulden-nun-koennte-eine-klage-drohen_id_4810392.html[Betrug der Kaschierung griechischer Schulden für den EU-Beitritt] und ist hochgradig verstrickt mit Politik und Wirtschaft (siehe ref:liste-einflussreicher-personen[Liste einflussreicher Personen]). Hierzu einige Links:
 
 * Video: https://www.youtube.com/watch?v=eEV3zJbahvM[Goldman Sachs rules the world - Trader Interview BBC]
 * Video: https://www.youtube.com/watch?v=l1dEENvRyl8[Goldman Sachs - Owner of Europe AND USA]
@@ -33,6 +33,25 @@ Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldm
 * Video: https://www.youtube.com/watch?v=Yt78kXEJNrs[Die Anstalt: Goldman Sachs - Bestens vernetzt (ZDF)]
 
 == Federal Reserve
+Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grund private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Ein paar Zitate berühmter US-Amerikaner machen dies sehr deutlich:
+
+[quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
+____
+Dieser [Federal Reserve Act] etabliert das gigantischste Kartell auf Erden.
+Wenn President Woodrow Wilson dies unterzeichnet, wird die unsichtbare Regierung der Geldmacht legalisiert sein.
+[...] Das schlimmste legislative Verbrechen aller Zeiten wird durch dieses Gesetz verübt.
+____
+'''
+[quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
+____
+Eigentlich ist es gut, dass die Menschen der Nation unser Banken- und Geldsystem nicht verstehen. Würden sie es nämlich, so hätten wir eine Revolution noch vor morgen früh.
+____
+'''
+[quote, Louis T. McFadden (1876 - 1936), http://en.wikiquote.org/wiki/Federal_Reserve_System]
+____
+Herr Vorsitzender, wir haben in diesem Land eine der korruptesten Institutionen, die die Welt je kannte. Ich spreche von dem Federal Reserve Board und den Federal Reserve Banken. 
+Das Federal Reserve Board, ein staatliches Gremium, hat die Regierung der Vereinigten Staaten um genug Geld betrogen, um die Staatsschulden zu bezahlen. Die Plünderungen und die Ungerechtigkeiten des Federal Reserve Board und der Federal Reserve Banken, die zusammenarbeiten, haben dieses Land genug Geld gekostet um die Staatschulden vielfach zurückzuzahlen. Diese bösartige Einrichtung hat die Bürger der Vereinigten Staaten verarmt und ruiniert; hat sich selbst und praktisch die Regierung in den Bankrott getrieben. Sie haben dies durch Mängel am Gesetz unter dem sie operieren erreicht, durch die Misswirtschaft dieses Gesetzes des Federal Reserve Board und durch die korrupten Praktiken der Geld-Geier, die es kontrollieren.
+____
 
 
 == IWF
