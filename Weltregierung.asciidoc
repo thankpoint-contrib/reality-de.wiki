@@ -33,7 +33,7 @@ Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldm
 * Video: https://www.youtube.com/watch?v=Yt78kXEJNrs[Die Anstalt: Goldman Sachs - Bestens vernetzt (ZDF)]
 
 == Federal Reserve
-Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grund private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Ein paar Zitate berühmter US-Amerikaner machen dies sehr deutlich:
+Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grunde private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Ein paar Zitate berühmter US-Amerikaner machen dies sehr deutlich:
 
 [quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
 ____
