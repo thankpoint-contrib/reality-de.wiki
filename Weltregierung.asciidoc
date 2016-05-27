@@ -29,10 +29,30 @@ Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldm
 * Excel-Liste: https://netstudien.wordpress.com/2015/01/15/goldman-sachs-partner-excel-liste-mit-daten-uber-positionen-in-regierung-und-wirtschaft/[Positionen Goldman-Sachs Partner mit Positionen in Regierung und Wirtschaft].
 * Video: https://www.youtube.com/watch?v=Yt78kXEJNrs[Die Anstalt: Goldman Sachs - Bestens vernetzt (ZDF)]
 
+== Federal Reserve
+
+
 == IWF
-Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internationale Währungsfond] (IWF) ist eine Sonderorganisation der Vereinten Nationen mit der Hauptaufgabe Kredite an Länder mit Zahlungsbilanzschwierigkeiten zu vergeben. Diese Kredite werden jedoch an harte Bedingungen wie Privatisierungen geknüpft, wodurch der IWF großen politischen Einfluss nimmt.
+Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internationale Währungsfond] (IWF) ist eine Sonderorganisation der Vereinten Nationen mit Sitz in Washington D.C. Ihre Hauptaufgabe ist es, Kredite an Länder mit Zahlungsbilanzschwierigkeiten zu vergeben. Diese Kredite werden jedoch an harte Bedingungen wie Privatisierungen geknüpft, wodurch der IWF großen politischen Einfluss nimmt.
 
 * Buch: http://www.tectum-verlag.de/weltmacht-iwf.html[Weltmacht IWF - Chronik eines Raubzugs]
+
+== Weltbank
+Die https://de.wikipedia.org/wiki/Weltbank[Weltbank] ist eine multinationale Entwicklungsbank mit Sitz in Washington D.C.
+Die Weltbank stellt unterstützt die Finanzierung von Entwicklungs- und Aufbauprojekten im Bereich der Realwirtschaft.
+
+== EZB
+Die https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[Europäische Zentralbank] (EZB) ist die gemeinsame Währungsbehörde der Mitgliedstaaten der Europäischen Währungsunion mit Sitz in Frankfurt am Main.
+
+== EU-Kommission
+Die https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission[Europäischer Kommission] 
+
+== ESM
+Der https://de.wikipedia.org/wiki/Europ%C3%A4ischer_Stabilit%C3%A4tsmechanismus[Europäische Stabilitätsmechanismus] (ESM)
+
+== Troika und Quadriga
+Aus der https://de.wikipedia.org/wiki/Troika_(EU-Politik)[Troika] wurde 2015 zur https://de.wikipedia.org/wiki/Quadriga_(EU-Politik)[Quadriga] ist eine Kooperation von link:EZB[], link:IWF[], link:EU-Kommission[] und https://de.wikipedia.org/wiki/Europ%C3%A4ischer_Stabilit%C3%A4tsmechanismus[ESM].
+Die Quadriga verhandelt mit Staaten, die sich wie Griechenland in Zahlungsschwierigkeiten befinden, über Kreditprogramme und damit verbundene Auflagen.
 
 == Liste einflussreicher Personen
 
@@ -43,6 +63,8 @@ Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internation
 |https://de.wikipedia.org/wiki/Peter_Sutherland[Peter Sutherland]|irischer Politiker, EU-Kommissar für Wettbewerb, UN-Sonderberichterstatter für Migranten|Vorsitzender (seit 95)|X| |
 |https://de.wikipedia.org/wiki/Mario_Monti[Mario Monti]|italienischer Ministerpräsident, Wirtschaftswissenschaftler und Politiker, EU-Kommissar Binnenmarkt/Wettbewerb|Board of International Advisors|X| |
 |https://de.wikipedia.org/wiki/Mario_Draghi[Mario Draghi]|Präsident der https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[EZB], italienischer Bankmanager und Wirtschaftswissenschaftler, Präsident der Italienischen Nationalbank|stellvertretender Vorsitzender und Managing Director (02-05)| |
+|https://de.wikipedia.org/wiki/Robert_Zoellick[Robert Zoellick]|Präsident der link:Weltbank[], US-Politiker
 |https://de.wikipedia.org/wiki/Loukas_Papadimos[Lucas Papademos]| griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung, Vizepräsident der https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[EZB]|Vizepräsident EU (02-05)| | |
+|https://de.wikipedia.org/wiki/Jean-Claude_Juncker[Jean-Claude Juncker]|Finanzminister und Premierminister von Luxemburg, Vorstand link:EU-Kommission[]| | | | |
 
 |=======================
