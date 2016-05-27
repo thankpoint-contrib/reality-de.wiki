@@ -94,6 +94,6 @@ Die Quadriga verhandelt mit Staaten, die sich wie Griechenland in Zahlungsschwie
 |https://de.wikipedia.org/wiki/Robert_Zoellick[Robert Zoellick]|Präsident der link:Weltbank[], US-Politiker| |Vizepräsident(06-07); Vorsitzender(13)|08-10/12-15| | |
 |https://de.wikipedia.org/wiki/Loukas_Papadimos[Lucas Papademos]|griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung|Vizepräsident der xref:ezb[EZB], Vizepräsident EUK (02-05)|Verschleierung der griechischen Haushaltsbilanzen| | | |
 |https://de.wikipedia.org/wiki/Jean-Claude_Juncker[Jean-Claude Juncker]|Finanzminister und Premierminister von Luxemburg, |Vorstand link:EU-Kommission[]| | | | |
-|https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]|deutsche Bundeskanzlerin| | | | | |X
+|https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]|deutsche Bundeskanzlerin| | |05| | |X
 |https://de.wikipedia.org/wiki/Guido_Westerwelle[Guido Westerwelle]|FDP, Minister des Auswärtigen| | |07| | |X
 |=======================
