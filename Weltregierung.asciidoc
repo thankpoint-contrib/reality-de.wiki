@@ -16,7 +16,7 @@ Hier mal einige Links zum Thema:
 == Trilaterale Kommission
 Die https://de.wikipedia.org/wiki/Trilaterale_Kommission[trilaterale Kommission] ist eine private Politikberatung. Sie hat ca. 400 höchst einflussreiche Mitglieder im Wesentlichen aus Europa, Nordamerika und Japan.
 
-== Transatlantik Brücke
+== Atlantik Brücke
 Die https://de.wikipedia.org/wiki/Atlantik-Br%C3%BCcke[Atlantik-Brücke] ist ein deutsch-amerikanisches Elitenetzwerk mit ca. 500  führende Persönlichkeiten aus Politik, Finanzwesen, Wirtschaft und Medien. Über diese "gemeinnützige" Organisation nimmt Amerika großen Einfluss auf deutsche Politik und Medien.
 
 * Buch: http://www.kopp-verlag.de/Gekaufte-Journalisten.htm?websale8=kopp-verlag&pi=939100&ws_tp1=kw&ref=adg2015424&subref=dsa_buecher&gclid=CPu61LeD-8wCFfYy0wodbvsP7w[Gekaufte Journalisten]
@@ -33,3 +33,12 @@ Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldm
 Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internationale Währungsfond] (IWF) ist eine Sonderorganisation der Vereinten Nationen mit der Hauptaufgabe Kredite an Länder mit Zahlungsbilanzschwierigkeiten zu vergeben. Diese Kredite werden jedoch an harte Bedingungen wie Privatisierungen geknüpft, wodurch der IWF großen politischen Einfluss nimmt.
 
 * Buch: http://www.tectum-verlag.de/weltmacht-iwf.html[Weltmacht IWF - Chronik eines Raubzugs]
+
+== Einflussreiche Personen
+
+
+[options="header"]
+|=======================
+|*Person*|*Globale Funktion*|*Goldman-Sachs*|*Trilaterale Komission*|*CFR*|*Atlantik Brücke*
+|https://de.wikipedia.org/wiki/Alexander_Dibelius[Alexander Dibelius]|Berater von https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]|CEO DE,CH,AU,RU,Eastern Europe (02-14)| | |
+|=======================
