@@ -5,7 +5,7 @@ toc::[]
 
 Wer regiert eigentlich die Welt?
 Sind es die Präsidenten, Bundeskanzler und Politiker oder steht über diesen etwas noch mächtigeres?
-Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten Personen zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe ref:liste-einflussreicher-personen[Liste einflussreicher Personen]).
+Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten Personen zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe xref:liste-einflussreicher-personen[Liste einflussreicher Personen]).
 
 == Bilderberger
 
@@ -25,7 +25,7 @@ Die https://de.wikipedia.org/wiki/Atlantik-Br%C3%BCcke[Atlantik-Brücke] ist ein
 * Buch: http://www.kopp-verlag.de/Gekaufte-Journalisten.htm?websale8=kopp-verlag&pi=939100&ws_tp1=kw&ref=adg2015424&subref=dsa_buecher&gclid=CPu61LeD-8wCFfYy0wodbvsP7w[Gekaufte Journalisten]
 
 == Goldman Sachs
-Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldman Sachs] ist vertreten in allen wichtigen Finanzzentren der Welt. Sie war verwickelt in den http://www.focus.de/finanzen/banken/beim-eintritt-in-den-euro-goldman-sachs-kaschierte-griechische-schulden-nun-koennte-eine-klage-drohen_id_4810392.html[Betrug der Kaschierung griechischer Schulden für den EU-Beitritt] und ist hochgradig verstrickt mit Politik und Wirtschaft (siehe ref:liste-einflussreicher-personen[Liste einflussreicher Personen]). Hierzu einige Links:
+Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldman Sachs] ist vertreten in allen wichtigen Finanzzentren der Welt. Sie war verwickelt in den http://www.focus.de/finanzen/banken/beim-eintritt-in-den-euro-goldman-sachs-kaschierte-griechische-schulden-nun-koennte-eine-klage-drohen_id_4810392.html[Betrug der Kaschierung griechischer Schulden für den EU-Beitritt] und ist hochgradig verstrickt mit Politik und Wirtschaft (siehe xref:liste-einflussreicher-personen[Liste einflussreicher Personen]). Hierzu einige Links:
 
 * Video: https://www.youtube.com/watch?v=eEV3zJbahvM[Goldman Sachs rules the world - Trader Interview BBC]
 * Video: https://www.youtube.com/watch?v=l1dEENvRyl8[Goldman Sachs - Owner of Europe AND USA]
@@ -78,7 +78,7 @@ ist eine Finanzierungsinstitution mit Sitz in Luxemburg. Er ist Teil des https:/
 * Website: http://www.stop-esm.org/[Stop-ESM]
 
 == Troika und Quadriga
-Aus der https://de.wikipedia.org/wiki/Troika_(EU-Politik)[Troika] wurde 2015 zur https://de.wikipedia.org/wiki/Quadriga_(EU-Politik)[Quadriga] ist eine Kooperation von link:EZB[], link:IWF[], link:EU-Kommission[] und https://de.wikipedia.org/wiki/Europ%C3%A4ischer_Stabilit%C3%A4tsmechanismus[ESM].
+Aus der https://de.wikipedia.org/wiki/Troika_(EU-Politik)[Troika] wurde 2015 zur https://de.wikipedia.org/wiki/Quadriga_(EU-Politik)[Quadriga] ist eine Kooperation von xref:ezb[EZB], xref:iwf[IWF], xref:eu-kommission[EU-Kommission] und xref:esm[ESM].
 Die Quadriga verhandelt mit Staaten, die sich wie Griechenland in Zahlungsschwierigkeiten befinden, über Kreditprogramme und damit verbundene Auflagen.
 
 == Liste einflussreicher Personen
@@ -86,7 +86,7 @@ Die Quadriga verhandelt mit Staaten, die sich wie Griechenland in Zahlungsschwie
 [options="header"]
 |=======================
 |*Person*|*Globale Funktion*|*EU*|*Goldman-Sachs*|*Bilderberger*|*Trilaterale Komission*|*CFR*|*Atlantik Brücke*
-|https://de.wikipedia.org/wiki/Alan_Greenspan[Alan Greenspan]|Vorsitzender der ref:federal-reserve[FED] (87-06), JP Morgan, Time Magazine| |X|X|X| |
+|https://de.wikipedia.org/wiki/Alan_Greenspan[Alan Greenspan]|Vorsitzender der xref:federal-reserve[FED] (87-06), JP Morgan, Time Magazine| |X|X|X| |
 |https://de.wikipedia.org/wiki/Alexander_Dibelius[Alexander Dibelius]|Berater von https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]| |CEO DE,CH,AU,RU,Eastern Europe (02-14)| | | |X
 |https://de.wikipedia.org/wiki/Peter_Sutherland[Peter Sutherland]|irischer Politiker, UN-Sonderberichterstatter für Migranten|Kommissar für Wettbewerb|Vorsitzender (seit 95)| |X| |
 |https://de.wikipedia.org/wiki/Mario_Monti[Mario Monti]|italienischer Ministerpräsident, Wirtschaftswissenschaftler und Politiker|Kommissar Binnenmarkt/Wettbewerb|Board of International Advisors| |X| |
