@@ -34,12 +34,15 @@ Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internation
 
 * Buch: http://www.tectum-verlag.de/weltmacht-iwf.html[Weltmacht IWF - Chronik eines Raubzugs]
 
-== Einflussreiche Personen
-
+== Liste einflussreicher Personen
 
 [options="header"]
 |=======================
 |*Person*|*Globale Funktion*|*Goldman-Sachs*|*Trilaterale Komission*|*CFR*|*Atlantik Brücke*
 |https://de.wikipedia.org/wiki/Alexander_Dibelius[Alexander Dibelius]|Berater von https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]|CEO DE,CH,AU,RU,Eastern Europe (02-14)| | |
 |https://de.wikipedia.org/wiki/Peter_Sutherland[Peter Sutherland]|irischer Politiker, EU-Kommissar für Wettbewerb, UN-Sonderberichterstatter für Migranten|Vorsitzender (seit 95)|X| |
+|https://de.wikipedia.org/wiki/Mario_Monti[Mario Monti]|italienischer Ministerpräsident, Wirtschaftswissenschaftler und Politiker, EU-Kommissar Binnenmarkt/Wettbewerb|Board of International Advisors|X| |
+|https://de.wikipedia.org/wiki/Mario_Draghi[Mario Draghi]|Präsident der https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[EZB], italienischer Bankmanager und Wirtschaftswissenschaftler, Präsident der Italienischen Nationalbank|stellvertretender Vorsitzender und Managing Director (02-05)| |
+|https://de.wikipedia.org/wiki/Loukas_Papadimos[Lucas Papademos]| griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung, Vizepräsident der https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[EZB]|Vizepräsident EU (02-05)| | |
+
 |=======================
