@@ -1,0 +1,23 @@
+= Federal Reserve
+
+Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grunde private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Ein paar Zitate berühmter US-Amerikaner machen dies sehr deutlich:
+
+[quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
+____
+Dieser [Federal Reserve Act] etabliert das gigantischste Kartell auf Erden.
+Wenn President Woodrow Wilson dies unterzeichnet, wird die unsichtbare Regierung der Geldmacht legalisiert sein.
+[...] Das schlimmste legislative Verbrechen aller Zeiten wird durch dieses Gesetz verübt.
+____
+'''
+[quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
+____
+Eigentlich ist es gut, dass die Menschen der Nation unser Banken- und Geldsystem nicht verstehen. Würden sie es nämlich, so hätten wir eine Revolution noch vor morgen früh.
+____
+'''
+[quote, Louis T. McFadden (1876 - 1936), http://en.wikiquote.org/wiki/Federal_Reserve_System]
+____
+Herr Vorsitzender, wir haben in diesem Land eine der korruptesten Institutionen, die die Welt je kannte. Ich spreche von dem Federal Reserve Board und den Federal Reserve Banken. 
+Das Federal Reserve Board, ein staatliches Gremium, hat die Regierung der Vereinigten Staaten um genug Geld betrogen, um die Staatsschulden zu bezahlen. Die Plünderungen und die Ungerechtigkeiten des Federal Reserve Board und der Federal Reserve Banken, die zusammenarbeiten, haben dieses Land genug Geld gekostet um die Staatschulden vielfach zurückzuzahlen. Diese bösartige Einrichtung hat die Bürger der Vereinigten Staaten verarmt und ruiniert; hat sich selbst und praktisch die Regierung in den Bankrott getrieben. Sie haben dies durch Mängel am Gesetz unter dem sie operieren erreicht, durch die Misswirtschaft dieses Gesetzes des Federal Reserve Board und durch die korrupten Praktiken der Geld-Geier, die es kontrollieren.
+____
+
+* Artikel: https://jasminrevolution.wordpress.com/2013/11/18/goldman-sachs-und-die-kriminalgeschichte-der-fed/[Goldman Sachs und die Kriminalgeschichte der FED]
