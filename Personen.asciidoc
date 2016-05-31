@@ -5,6 +5,7 @@
 |*Person*|*Globale Funktion*|*EU*|*Goldman-Sachs*|*Bilderberger*|*Trilaterale Komission*|*CFR*|*Atlantik Brücke*
 |link:AlanGreenspan[Alan Greenspan]|Vorsitzender der xref:federal-reserve[FED] (87-06), JP Morgan, Time Magazine| |link:AlanGreenspan[X]|link:AlanGreenspan[X]|link:AlanGreenspan[X]| |
 |link:DavidRockefeller[David Rockefeller]|Bankier und Milliardär| | |link:DavidRockefeller[X]| |link:DavidRockefeller[X]|
+|link:AlexanderDibelius[Alexander Dibelius]|Berater von link:AngelaMerkel[Angela Merkel]| |link:AlexanderDibelius[X]| | | |link:AlexanderDibelius[X]
 |=======================
 
 
@@ -12,8 +13,6 @@ TODO
 [options="header"]
 |=======================
 |*Person*|*Globale Funktion*|*EU*|*Goldman-Sachs*|*Bilderberger*|*Trilaterale Komission*|*CFR*|*Atlantik Brücke*
-|https://de.wikipedia.org/wiki/David_Rockefeller[David Rockefeller]|Bankier und Milliardär| | |80/07-09| |Präsident|
-|https://de.wikipedia.org/wiki/Alexander_Dibelius[Alexander Dibelius]|Berater von https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]| |CEO DE,CH,AU,RU,Eastern Europe (02-14)| | | |X
 |https://de.wikipedia.org/wiki/Peter_Sutherland[Peter Sutherland]|irischer Politiker, UN-Sonderberichterstatter für Migranten|Kommissar für Wettbewerb|Vorsitzender (seit 95)| |X| |
 |https://de.wikipedia.org/wiki/Mario_Monti[Mario Monti]|italienischer Ministerpräsident, Wirtschaftswissenschaftler und Politiker|Kommissar Binnenmarkt/Wettbewerb|Board of International Advisors|13|X| |
 |https://de.wikipedia.org/wiki/Mario_Draghi[Mario Draghi]|italienischer Bankmanager und Wirtschaftswissenschaftler, Präsident der Italienischen Nationalbank|Präsident der xref:ezb[EZB]|stellvertretender Vorsitzender und Managing Director (02-05)| | | |
