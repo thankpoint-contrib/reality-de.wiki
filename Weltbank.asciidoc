@@ -1,0 +1,4 @@
+= Weltbank
+
+Die https://de.wikipedia.org/wiki/Weltbank[Weltbank] ist eine multinationale Entwicklungsbank mit Sitz in Washington D.C.
+Die Weltbank stellt unterstützt die Finanzierung von Entwicklungs- und Aufbauprojekten im Bereich der Realwirtschaft. Sie arbeitet eng mit ihrem Nachbarn link:IWF[] zusammen.
