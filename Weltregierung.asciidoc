@@ -19,14 +19,6 @@ Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream un
 * link:AtlantikBruecke[Atlantik Brücke]
 * link:Bilderberger[]
 
-== Weltbank
-Die https://de.wikipedia.org/wiki/Weltbank[Weltbank] ist eine multinationale Entwicklungsbank mit Sitz in Washington D.C.
-Die Weltbank stellt unterstützt die Finanzierung von Entwicklungs- und Aufbauprojekten im Bereich der Realwirtschaft.
-
-== Troika und Quadriga
-Aus der https://de.wikipedia.org/wiki/Troika_(EU-Politik)[Troika] wurde 2015 zur https://de.wikipedia.org/wiki/Quadriga_(EU-Politik)[Quadriga] ist eine Kooperation von xref:ezb[EZB], xref:iwf[IWF], xref:eu-kommission[EU-Kommission] und xref:esm[ESM].
-Die Quadriga verhandelt mit Staaten, die sich wie Griechenland in Zahlungsschwierigkeiten befinden, über Kreditprogramme und damit verbundene Auflagen.
-
 == Liste einflussreicher Personen
 
 [options="header"]
