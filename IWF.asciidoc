@@ -1,0 +1,5 @@
+= IWF
+
+Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internationale Währungsfond] (IWF) ist eine Sonderorganisation der Vereinten Nationen mit Sitz in Washington D.C. Ihre Hauptaufgabe ist es, Kredite an Länder mit Zahlungsbilanzschwierigkeiten zu vergeben. Diese Kredite werden jedoch an harte Bedingungen wie Privatisierungen geknüpft, wodurch der IWF großen politischen Einfluss nimmt.
+
+* Buch: http://www.tectum-verlag.de/weltmacht-iwf.html[Weltmacht IWF - Chronik eines Raubzugs]
