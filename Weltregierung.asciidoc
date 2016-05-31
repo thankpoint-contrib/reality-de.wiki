@@ -5,77 +5,21 @@ toc::[]
 
 Wer regiert eigentlich die Welt?
 Sind es die Präsidenten, Bundeskanzler und Politiker oder steht über diesen etwas noch mächtigeres?
-Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten Personen zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe xref:liste-einflussreicher-personen[Liste einflussreicher Personen]).
+Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten Personen zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe link:Personen[Liste einflussreicher Personen]). Hierzu empfehlen wir folgende link:Organisationen[], Institutionen bzw. Gruppierungen besonders zu studieren:
 
-== Bilderberger
-
-Die sogenannten https://de.wikipedia.org/wiki/Bilderberg-Konferenz[Bilderberger-Konferenzen] sind geheime Treffen von sehr einflussreichen Personen aus link:Politik[], Militär, Wirtschaft und link:Medien[]. Wenn etwas geheim ist, wird natürlich viel spekuliert. Fakt ist jedoch, dass so viel für die Geheimhaltung getan wurde und wird, dass man stutzig wird und mal genauer nachschauen sollte.
-Hier mal einige Links zum Thema:
-
-* Artikel: http://www.deutschlandfunk.de/re-feudalisierung-und-privatisierung-der-macht.724.de.html?dram:article_id=99848[Deutschlandfunk: Re-Feudalisierung und Privatisierung der Macht?]
-* Artikel: http://www.flegel-g.de/Deutsche-Bilderbergteilnehmer.html[Deutsche Teilnehmer an Bilderberg-Treffen]
-* Video: https://www.youtube.com/watch?v=ZMenXf32MD4[Bilderberger - das geheime Zentrum der Macht]. 
-
-== Trilaterale Kommission
-Die https://de.wikipedia.org/wiki/Trilaterale_Kommission[trilaterale Kommission] ist eine private Politikberatung. Sie hat ca. 400 höchst einflussreiche Mitglieder im Wesentlichen aus Europa, Nordamerika und Japan.
-
-== Atlantik Brücke
-Die https://de.wikipedia.org/wiki/Atlantik-Br%C3%BCcke[Atlantik-Brücke] ist ein deutsch-amerikanisches Elitenetzwerk mit ca. 500  führende Persönlichkeiten aus Politik, Finanzwesen, Wirtschaft und Medien. Über diese "gemeinnützige" Organisation nimmt Amerika großen Einfluss auf deutsche Politik und Medien.
-
-* Buch: http://www.kopp-verlag.de/Gekaufte-Journalisten.htm?websale8=kopp-verlag&pi=939100&ws_tp1=kw&ref=adg2015424&subref=dsa_buecher&gclid=CPu61LeD-8wCFfYy0wodbvsP7w[Gekaufte Journalisten]
-
-== Goldman Sachs
-Die größte US-Investmentbank https://de.wikipedia.org/wiki/Goldman_Sachs[Goldman Sachs] ist vertreten in allen wichtigen Finanzzentren der Welt. Sie war verwickelt in den http://www.focus.de/finanzen/banken/beim-eintritt-in-den-euro-goldman-sachs-kaschierte-griechische-schulden-nun-koennte-eine-klage-drohen_id_4810392.html[Betrug der Kaschierung griechischer Schulden für den EU-Beitritt] und ist hochgradig verstrickt mit Politik und Wirtschaft (siehe xref:liste-einflussreicher-personen[Liste einflussreicher Personen]). Hierzu einige Links:
-
-* Video: https://www.youtube.com/watch?v=eEV3zJbahvM[Goldman Sachs rules the world - Trader Interview BBC]
-* Video: https://www.youtube.com/watch?v=l1dEENvRyl8[Goldman Sachs - Owner of Europe AND USA]
-* Excel-Liste: https://netstudien.wordpress.com/2015/01/15/goldman-sachs-partner-excel-liste-mit-daten-uber-positionen-in-regierung-und-wirtschaft/[Positionen Goldman-Sachs Partner mit Positionen in Regierung und Wirtschaft].
-* Video: https://www.youtube.com/watch?v=Yt78kXEJNrs[Die Anstalt: Goldman Sachs - Bestens vernetzt (ZDF)]
-
-== Federal Reserve
-Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grunde private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Ein paar Zitate berühmter US-Amerikaner machen dies sehr deutlich:
-
-[quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
-____
-Dieser [Federal Reserve Act] etabliert das gigantischste Kartell auf Erden.
-Wenn President Woodrow Wilson dies unterzeichnet, wird die unsichtbare Regierung der Geldmacht legalisiert sein.
-[...] Das schlimmste legislative Verbrechen aller Zeiten wird durch dieses Gesetz verübt.
-____
-'''
-[quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
-____
-Eigentlich ist es gut, dass die Menschen der Nation unser Banken- und Geldsystem nicht verstehen. Würden sie es nämlich, so hätten wir eine Revolution noch vor morgen früh.
-____
-'''
-[quote, Louis T. McFadden (1876 - 1936), http://en.wikiquote.org/wiki/Federal_Reserve_System]
-____
-Herr Vorsitzender, wir haben in diesem Land eine der korruptesten Institutionen, die die Welt je kannte. Ich spreche von dem Federal Reserve Board und den Federal Reserve Banken. 
-Das Federal Reserve Board, ein staatliches Gremium, hat die Regierung der Vereinigten Staaten um genug Geld betrogen, um die Staatsschulden zu bezahlen. Die Plünderungen und die Ungerechtigkeiten des Federal Reserve Board und der Federal Reserve Banken, die zusammenarbeiten, haben dieses Land genug Geld gekostet um die Staatschulden vielfach zurückzuzahlen. Diese bösartige Einrichtung hat die Bürger der Vereinigten Staaten verarmt und ruiniert; hat sich selbst und praktisch die Regierung in den Bankrott getrieben. Sie haben dies durch Mängel am Gesetz unter dem sie operieren erreicht, durch die Misswirtschaft dieses Gesetzes des Federal Reserve Board und durch die korrupten Praktiken der Geld-Geier, die es kontrollieren.
-____
-
-* Artikel: https://jasminrevolution.wordpress.com/2013/11/18/goldman-sachs-und-die-kriminalgeschichte-der-fed/[Goldman Sachs und die Kriminalgeschichte der FED]
-
-== IWF
-Der https://de.wikipedia.org/wiki/Internationaler_W%C3%A4hrungsfonds[Internationale Währungsfond] (IWF) ist eine Sonderorganisation der Vereinten Nationen mit Sitz in Washington D.C. Ihre Hauptaufgabe ist es, Kredite an Länder mit Zahlungsbilanzschwierigkeiten zu vergeben. Diese Kredite werden jedoch an harte Bedingungen wie Privatisierungen geknüpft, wodurch der IWF großen politischen Einfluss nimmt.
-
-* Buch: http://www.tectum-verlag.de/weltmacht-iwf.html[Weltmacht IWF - Chronik eines Raubzugs]
+* link:FED[Federal Reserve]
+* link:IWF[Internationaler Währungsfond]
+* link:EZB[Europäische Zentralbank]
+* link:ESM[Europäischer Stabilitätsmechanismus]
+* link:EUKommission[Europäische Kommission]
+* link:GoldmanSachs[Goldman Sachs]
+* link:TrilateraleKommission[Trilaterale Kommission]
+* link:AtlantikBruecke[Atlantik Brücke]
+* link:Bilderberger[]
 
 == Weltbank
 Die https://de.wikipedia.org/wiki/Weltbank[Weltbank] ist eine multinationale Entwicklungsbank mit Sitz in Washington D.C.
 Die Weltbank stellt unterstützt die Finanzierung von Entwicklungs- und Aufbauprojekten im Bereich der Realwirtschaft.
-
-== EZB
-Die https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[Europäische Zentralbank] (EZB) ist die gemeinsame Währungsbehörde der Mitgliedstaaten der Europäischen Währungsunion mit Sitz in Frankfurt am Main.
-
-== EU-Kommission
-Die https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission[Europäischer Kommission] ist ein supranationales Organ der EU. Sie bildet die Exekutive wahr und entspricht damit der "EU-Regierung".
-
-== ESM
-Der https://de.wikipedia.org/wiki/Europ%C3%A4ischer_Stabilit%C3%A4tsmechanismus[Europäische Stabilitätsmechanismus] (ESM)
-ist eine Finanzierungsinstitution mit Sitz in Luxemburg. Er ist Teil des https://de.wikipedia.org/wiki/Euro-Rettungsschirm[Euro-Rettungsschirms].
-
-* Video: https://www.youtube.com/watch?v=k5SDIWzOMr8[Der ESM Vertrag - Demokratie an der EU Garderobe abgegeben]
-* Website: http://www.stop-esm.org/[Stop-ESM]
 
 == Troika und Quadriga
 Aus der https://de.wikipedia.org/wiki/Troika_(EU-Politik)[Troika] wurde 2015 zur https://de.wikipedia.org/wiki/Quadriga_(EU-Politik)[Quadriga] ist eine Kooperation von xref:ezb[EZB], xref:iwf[IWF], xref:eu-kommission[EU-Kommission] und xref:esm[ESM].
