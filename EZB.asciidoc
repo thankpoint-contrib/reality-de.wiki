@@ -1,0 +1,3 @@
+= EZB
+
+Die https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank[Europäische Zentralbank] (EZB) ist die gemeinsame Währungsbehörde der Mitgliedstaaten der Europäischen Währungsunion mit Sitz in Frankfurt am Main.
