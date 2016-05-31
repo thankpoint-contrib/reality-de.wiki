@@ -12,7 +12,6 @@
 |link:MarioMonti[Mario Monti]|italienischer Ministerpräsident, Wirtschaftswissenschaftler und Politiker, EU-Kommissar für Binnenmarkt/Wettbewerb|link:MarioMonti[X]|link:MarioMonti[X]|link:MarioMonti[X]| |
 |link:MarioDraghi[Mario Draghi]|italienischer Bankmanager und Wirtschaftswissenschaftler, Präsident der Italienischen Nationalbank, Präsident der link:EZB[]|link:MarioDraghi[X]| | | |
 |link:Robert_Zoellick[Robert Zoellick]|Präsident der link:Weltbank[], US-Politiker|link:Robert_Zoellick[X]| | | |
-|link:LoukasPapadimos[Lucas Papademos]|griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung, Vizepräsident der link:EZB[], Vizepräsident link:EUKommission[EU-Kommission]|link:LoukasPapadimos[X]| | | |
 |link:JeanClaudeJuncker[Jean-Claude Juncker]|Finanzminister und Premierminister von Luxemburg, Vorstand link:EUKommission[EU-Kommission]| | | | |
 |link:ChristineLagarde[Christine Lagarde]|franz. Wirtschafts- und Finanzministerin, Direktorin link:IWF[]| |link:ChristineLagarde[X]| | |
 |link:AngelaMerkel[Angela Merkel]|deutsche Bundeskanzlerin| |link:AngelaMerkel[X]| | |link:AngelaMerkel[X]
@@ -23,6 +22,7 @@
 [options="header"]
 |=======================
 |*Person*|*Globale Funktion*|*link:GoldmanSachs[GS]*|*link:Bilderberger[BB]*|*link:TrilateraleKomission[TLK]*|*link:CFR[]*|*link:AtlantikBruecke[AB]*
+|link:LoukasPapadimos[Lucas Papademos]|griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung, Vizepräsident der link:EZB[], Vizepräsident link:EUKommission[EU-Kommission]|link:LoukasPapadimos[X]| | | |
 |link:GuidoWesterwelle[Guido Westerwelle]|FDP, Minister des Auswärtigen| |link:GuidoWesterwelle[X]| | |link:GuidoWesterwelle[X]
 |link:ColinPowell[Colin Powell]|US-Außenminister| |link:ColinPowell[X]| | |
 |=======================
