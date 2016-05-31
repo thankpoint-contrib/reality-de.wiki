@@ -1,0 +1,4 @@
+= Troika und Quadriga
+
+Aus der https://de.wikipedia.org/wiki/Troika_(EU-Politik)[Troika] wurde 2015 die https://de.wikipedia.org/wiki/Quadriga_(EU-Politik)[Quadriga]. Es handelt sich um eine Kooperation von link:EZB[], link:IWF[], link:EUKommission[EU-Kommission] und xref:ESM[].
+Die Quadriga verhandelt mit Staaten, die sich wie Griechenland in Zahlungsschwierigkeiten befinden, über Kreditprogramme und damit verbundene Auflagen.
