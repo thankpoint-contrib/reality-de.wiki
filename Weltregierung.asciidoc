@@ -9,9 +9,11 @@ Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream un
 
 * link:FED[Federal Reserve]
 * link:IWF[Internationaler Währungsfond]
+* link:Weltbank[]
 * link:EZB[Europäische Zentralbank]
 * link:ESM[Europäischer Stabilitätsmechanismus]
 * link:EUKommission[Europäische Kommission]
+* link:Quadriga[]
 * link:GoldmanSachs[Goldman Sachs]
 * link:TrilateraleKommission[Trilaterale Kommission]
 * link:AtlantikBruecke[Atlantik Brücke]
