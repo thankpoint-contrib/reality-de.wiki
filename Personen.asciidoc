@@ -22,7 +22,7 @@
 |=======================
 |*Person*|*Globale Funktion*|*link:GoldmanSachs[GS]*|*link:Bilderberger[BB]*|*link:TrilateraleKomission[TLK]*|*link:CFR[]*|*link:AtlantikBruecke[AB]*
 |link:LoukasPapadimos[Lucas Papademos]|griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung, Vizepräsident der link:EZB[], Vizepräsident link:EUKommission[EU-Kommission]|link:LoukasPapadimos[X]| | | |
-|link:RobertZoellick[Robert Zoellick]|Präsident der link:Weltbank[], US-Politiker|link:RobertZoellick[X]| | | |
+|link:RobertZoellick[Robert Zoellick]|Präsident der link:Weltbank[], US-Politiker|link:RobertZoellick[X]|link:RobertZoellick[X]| | |link:RobertZoellick[X]
 |link:GuidoWesterwelle[Guido Westerwelle]|FDP, Minister des Auswärtigen| |link:GuidoWesterwelle[X]| | |link:GuidoWesterwelle[X]
 |link:ColinPowell[Colin Powell]|US-Außenminister| |link:ColinPowell[X]| | |
 |=======================
