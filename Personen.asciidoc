@@ -1,4 +1,6 @@
-== Liste einflussreicher Personen
+= Einflussreiche Personen
+
+== Amtierende einflussreiche Personen
 
 [options="header"]
 |=======================
@@ -14,23 +16,13 @@
 |link:JeanClaudeJuncker[Jean-Claude Juncker]|Finanzminister und Premierminister von Luxemburg, Vorstand link:EUKommission[EU-Kommission]| | | | |
 |link:ChristineLagarde[Christine Lagarde]|franz. Wirtschafts- und Finanzministerin, Direktorin link:IWF[]| |link:ChristineLagarde[X]| | |
 |link:AngelaMerkel[Angela Merkel]|deutsche Bundeskanzlerin| |link:AngelaMerkel[X]| | |link:AngelaMerkel[X]
-|link:GuidoWesterwelle[Guido Westerwelle]|FDP, Minister des Auswärtigen| |link:GuidoWesterwelle[X]| | |link:GuidoWesterwelle[X]
-|link:ColinPowell[Colin Powell]|US-Außenminister| |link:ColinPowell[X]| | |
 |=======================
 
+== Ehemalige einflussreiche Personen
 
-TODO
 [options="header"]
 |=======================
-|*Person*|*Globale Funktion*|*EU*|*Goldman-Sachs*|*Bilderberger*|*Trilaterale Komission*|*CFR*|*Atlantik Brücke*
-|https://de.wikipedia.org/wiki/Peter_Sutherland[Peter Sutherland]|irischer Politiker, UN-Sonderberichterstatter für Migranten|Kommissar für Wettbewerb|Vorsitzender (seit 95)| |X| |
-|https://de.wikipedia.org/wiki/Mario_Monti[Mario Monti]|italienischer Ministerpräsident, Wirtschaftswissenschaftler und Politiker|Kommissar Binnenmarkt/Wettbewerb|Board of International Advisors|13|X| |
-|https://de.wikipedia.org/wiki/Mario_Draghi[Mario Draghi]|italienischer Bankmanager und Wirtschaftswissenschaftler, Präsident der Italienischen Nationalbank|Präsident der xref:ezb[EZB]|stellvertretender Vorsitzender und Managing Director (02-05)| | | |
-|https://de.wikipedia.org/wiki/Robert_Zoellick[Robert Zoellick]|Präsident der xref:weltbank[Weltbank], US-Politiker| |Vizepräsident(06-07), Vorsitzender(13)|08-10/12-15| | |
-|https://de.wikipedia.org/wiki/Loukas_Papadimos[Lucas Papademos]|griechischer Premierminister und Chef der damaligen griechischen Übergangsregierung|Vizepräsident der xref:ezb[EZB], Vizepräsident EUK (02-05)|Verschleierung der griechischen Haushaltsbilanzen| | | |
-|https://de.wikipedia.org/wiki/Jean-Claude_Juncker[Jean-Claude Juncker]|Finanzminister und Premierminister von Luxemburg, |Vorstand link:EU-Kommission[]| | | | |
-|https://de.wikipedia.org/wiki/Christine_Lagarde[Christine Lagarde]|franz. Wirtschafts- und Finanzministerin, Direktorin xref:iwf[IWF]| | |13/14| | |
-|https://de.wikipedia.org/wiki/Angela_Merkel[Angela Merkel]|deutsche Bundeskanzlerin| | |05| | |X
-|https://de.wikipedia.org/wiki/Guido_Westerwelle[Guido Westerwelle]|FDP, Minister des Auswärtigen| | |07| | |X
-|https://de.wikipedia.org/wiki/Colin_Powell[Colin Powell]|US-Außenminister| | |97| | |
+|*Person*|*Globale Funktion*|*link:GoldmanSachs[GS]*|*link:Bilderberger[BB]*|*link:TrilateraleKomission[TLK]*|*link:CFR[]*|*link:AtlantikBruecke[AB]*
+|link:GuidoWesterwelle[Guido Westerwelle]|FDP, Minister des Auswärtigen| |link:GuidoWesterwelle[X]| | |link:GuidoWesterwelle[X]
+|link:ColinPowell[Colin Powell]|US-Außenminister| |link:ColinPowell[X]| | |
 |=======================
