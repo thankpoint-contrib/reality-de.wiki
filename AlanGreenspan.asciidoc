@@ -1,5 +1,9 @@
 = Alan Greenspan
 
-https://de.wikipedia.org/wiki/Alan_Greenspan[Alan Greenspan]
+https://de.wikipedia.org/wiki/Alan_Greenspan[Alan Greenspan] ist ein US-Wirtschaftswissenschaftler und war Vorsitzender der link:FED[Federal Reserve] (1987-2006).
 
-* CFR, TC, FED, JP Morgan, Time Magazine
+== link:TrilateraleKommission[Trilaterale Kommission]
+Er ist Gründungsmitglied der link:TrilateraleKommission[Trilateralen Kommission].
+
+== link:CFR[]
+Er ist Mitglied des link:CFR[].
