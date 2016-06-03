@@ -5,7 +5,7 @@ toc::[]
 
 Wer regiert eigentlich die Welt?
 Sind es die Präsidenten, Bundeskanzler und Politiker oder steht über diesen etwas noch mächtigeres?
-Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger Verschwörung ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten Personen zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe link:Personen[Liste einflussreicher Personen]). Hierzu empfehlen wir folgende link:Organisationen[], Institutionen bzw. Gruppierungen besonders zu studieren:
+Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream und völliger link:Verschwoerung[Verschwörung] ein ansatzweise klares Bild zu erlangen. Natürlich wird nicht das gesamte Weltgeschehen von einer Hand voll geheimer Männer im Voraus geplant, wie manche Verschwörungstheoretiker es heraufbeschwören. Auf der anderen Seite ist aber auch klar, dass unsere link:Politik[Politiker] nicht unabhängig operieren und Lobbyisten im Bundestag ein und ausgehen. Zudem sind gerade die hochrangigsten link:Personen[] zwischen Politik, Wirtschaft und Finanzen verstrickt (siehe link:Personen[Liste einflussreicher Personen]). Hierzu empfehlen wir folgende link:Organisationen[], Institutionen bzw. Gruppierungen besonders zu studieren:
 
 * link:FED[Federal Reserve]
 * link:IWF[Internationaler Währungsfond]
