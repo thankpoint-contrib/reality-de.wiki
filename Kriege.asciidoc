@@ -51,4 +51,5 @@ Man mag es für Commedy halten, aber es ist wie bei der Narrenfreiheit in den Di
 == Bücher
 Zu diesem Thema empfehlen wir folgende Bücher:
 
+* http://www.juergengraesslin.com/info_schwarzbuch.htm[Schwarzbuch Waffenhandel]
 * http://www.westendverlag.de/buecher-themen/programm/krieg-um-jeden-preis-james-risen.html[Krieg um jeden Preis]
