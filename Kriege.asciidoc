@@ -19,6 +19,14 @@ ____
 Wer noch einmal ein Gewehr in die Hand nehmen will, dem soll die Hand abfallen.
 ____
 
+Was sind die wirklichen Beweggründe hinter den Kriegen? Besuchen Sie dazu zu jedem Krieg eine der folgenden Unter-Seiten:
+
+* link:IrakKrieg1[Irak (90/91)]
+* link:IrakKrieg2[Irak (2003)]
+* link:AfghanistanKrieg[Afghanistan (2001+)]
+* link:LibyenKrieg[Libyen (2011)]
+* link:SyrienKrieg[Syrien (2011+)]
+
 == Irak
 
 * https://www.youtube.com/watch?v=EK-SngQIoyM[ZDF: Es begann mit einer Lüge - 10 Jahre nach dem Irak-Krieg]
@@ -36,20 +44,14 @@ ____
 
 == Ukraine
 
-* https://www.youtube.com/watch?v=41Mez5iEK4Q[US-Repräsentantenhaus will Krieg in Europa]
+* Video: https://www.youtube.com/watch?v=41Mez5iEK4Q[US-Repräsentantenhaus will Krieg in Europa]
 
-== Überblick und Zusammenfassung
-Links, die man hierzu studieren sollte:
+== Links
+Zu diesem Thema empfehlen wir folgendes:
 
-* https://www.youtube.com/watch?v=rh6ESH9tDgU[KenFM: Konkurrenz ist gut für das GAS-Geschäft]
-* http://www.arbeiterfotografie.com/galerie/kein-krieg/hintergrund/index-medien-und-krieg-1.html[Der Krieg und die Medien]
-
-Man mag es für Commedy halten, aber es ist wie bei der Narrenfreiheit in den Diktaturen, daher kann man es nur so in den Mainstream-Medien transportieren:
-
-* https://www.youtube.com/watch?v=_C0n4EUU2SE[Die Anstalt - Die USA im nahen Osten]
-
-== Bücher
-Zu diesem Thema empfehlen wir folgende Bücher:
-
-* http://www.juergengraesslin.com/info_schwarzbuch.htm[Schwarzbuch Waffenhandel]
-* http://www.westendverlag.de/buecher-themen/programm/krieg-um-jeden-preis-james-risen.html[Krieg um jeden Preis]
+* Buch: http://www.juergengraesslin.com/info_schwarzbuch.htm[Schwarzbuch Waffenhandel]
+* Buch: http://www.westendverlag.de/buecher-themen/programm/krieg-um-jeden-preis-james-risen.html[Krieg um jeden Preis]
+* Film: http://shop.macht-steuert-wissen.de/Sonderaktion/DVD-Ramstein---Das-letzte-Gefecht.html[Ramstein - Das letzte Gefecht]
+* Video: https://www.youtube.com/watch?v=rh6ESH9tDgU[KenFM: Konkurrenz ist gut für das GAS-Geschäft]
+* Artikel: http://www.arbeiterfotografie.com/galerie/kein-krieg/hintergrund/index-medien-und-krieg-1.html[Der Krieg und die Medien]
+* Video: https://www.youtube.com/watch?v=_C0n4EUU2SE[Die Anstalt - Die USA im nahen Osten] (Ja, Commedy aber nur durch Narrenfreiheit darf sowas ins Fernsehen)
