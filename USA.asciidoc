@@ -37,7 +37,7 @@ ____
 * 05.11.1912: Wilson wird President. Er verspricht ein Geldsystem frei von der Herrschaft der internationalen Bankiers der Wall Street.
 
 === 1913
-* 23.12.1913: Der Federal Reserve Act wird von President Wilson unterzeichnet (Bitte das Datum beachten, an dem gute Leute bei ihren Familien sind und nicht im Kongress)
+* 23.12.1913: Der link:FED[Federal Reserve Act] wird von President Wilson unterzeichnet (Bitte das Datum beachten, an dem gute Leute bei ihren Familien sind und nicht im Kongress)
 
 [quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
 ____
@@ -67,7 +67,7 @@ ____
 
 === 1963
 
-* 04.06.1963: John F. Kennedy unterzeichnet Executive Order 11110 ("Entmachtung der FED")
+* 04.06.1963: John F. Kennedy unterzeichnet Executive Order 11110 ("Entmachtung der link:FED[]")
 * 4 Mio. United States Notes werden erzeugt
 * 22.11.1963: John F. Kennedy wurde erschossen, der (offizielle) Mörder wird ebenfalls getötet.
 * 22.11.1963: Lyndon B. Johnson wird President
