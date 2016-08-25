@@ -48,6 +48,7 @@ Es gibt einige Projekte, die Lösungen oder Lösungsansätze zum Thema Geld und 
 * http://gradido.net/[Gradido]
 * https://github.com/thankpoint/thanks/wiki[ThankPoints]
 * http://www.vollgeld.de/[Vollgeld] (http://www.vollgeld-initiative.ch/[Schweizer Vollgeld Initiative])
+* http://www.zukunftsbanken.eu/[Zukunftsbanken]
 * http://en.wikipedia.org/wiki/Time-based_currency[Time-Dollar]
 * http://www.terratrc.org/[Terra]
 * http://de.wikipedia.org/wiki/SUCRE[SUCRE]
