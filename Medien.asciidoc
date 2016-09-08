@@ -28,6 +28,8 @@ Hier ein paar aktuelle Links zum Thema:
 == Alternativen
 Prüfen Sie folgende Medien auf ihre Berichterstattung und erwägen Sie bei Gefallen eine Spende:
 
-* http://www.neopresse.com/[NeoPresse]
 * http://kenfm.de/[KenFm]
+* http://www.nachdenkseiten.de/[NachDenkSeiten]
+* http://www.neopresse.com/[NeoPresse]
+* https://theintercept.com/[The Intercept]
 * http://griechenlandsoli.com/[Griechenlandsolidarität]
