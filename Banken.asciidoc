@@ -5,6 +5,13 @@ ____
 Mich interessiert nicht, wer die Gesetze macht, solange ich das Geld kontrolliere.
 ____
 
+== Banken mit großem Einfluss
+Welchen Einfluss eine Bank auf Politik nehmen kann, sieht man an den größten und mächtigsten Institutionen der Branche:
+
+* link:FED[Federal-Reserve-Bank] 
+* link:GoldmanSachs[Goldman-Sachs]
+* link:EZB[EZB] 
+
 == Bank ist nicht gleich Bank
 Wenn Sie das Thema link:Geld[] studiert haben, werden Sie vielleicht auch auf die Banken einen kritischen Blick werfen. Was macht Ihre Bank mit Ihrem Geld? Menschen ausbeuten? Waffen produzieren? Kriege finanzieren?
 
