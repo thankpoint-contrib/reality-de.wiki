@@ -1,6 +1,8 @@
 = Federal Reserve
 
-Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grunde private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Ein paar Zitate berühmter US-Amerikaner machen dies sehr deutlich:
+Das https://de.wikipedia.org/wiki/Federal_Reserve_System[Federal Reserve System] (FED) ist das Zentralbank-System der USA (US-Notenbank) mit Sitz in Washington D.C. Es besteht im Kern aus den zwölf regionalen Federal Reserve Banks, welche im Grunde private Aktiengesellschaften sind. Seit ihrer Gründung (1913) ist die FED immer wieder in der Kritik. Vorwürfe sind unter anderem, dass es sich gar nicht um eine staatliche (federal) Organisation handelt und der US-Präsident zwar den Vorstand wählen kann, aber faktisch keinen Einfluss auf die mächtige FED nehmen kann. Dies wird oft als absurde link:Verschwoerung[Verschwörung] abgetan, dabei wurde es in der Klage von John L. Lewis 1982 gerichtlich bestätigt (siehe http://www.save-a-patriot.org/files/view/frcourt.html[hier] oder http://media.ca8.uscourts.gov/opndir/05/04/042357P.pdf[hier]).
+
+Folgende Zitate berühmter US-Amerikaner machen den Skandal um die FED sehr deutlich:
 
 [quote, Charles A. Lindbergh (1859 - 1924), http://en.wikipedia.org/wiki/Charles_August_Lindbergh]
 ____
@@ -28,5 +30,6 @@ ____
 == Links
 
 * Artikel: https://jasminrevolution.wordpress.com/2013/11/18/goldman-sachs-und-die-kriminalgeschichte-der-fed/[Goldman Sachs und die Kriminalgeschichte der FED]
-* http://home.hiwaay.net/~becraft/mcfadden.html[Congressman McFadden on the Federal Reserve Corporation Remarks in Congress, 1934 - AN ASTOUNDING EXPOSURE]
+* Artikel: http://home.hiwaay.net/~becraft/mcfadden.html[Congressman McFadden on the Federal Reserve Corporation Remarks in Congress, 1934 - AN ASTOUNDING EXPOSURE]
 * Video: https://www.youtube.com/watch?v=k6zpfE7WjHI[The American dream]
+* Artikel: http://www.sweetliberty.org/issues/hoax/mcfadden.htm#.V_pdWskt2Jl[The Greatest Hoax - A tribute to Congressman Louis Thomas McFadden]
