@@ -10,6 +10,7 @@ Welchen Einfluss eine Bank auf Politik nehmen kann, sieht man an den größten u
 
 * link:FED[Federal-Reserve-Bank] 
 * link:GoldmanSachs[Goldman-Sachs]
+* link:IWF[Internationaler Währungsfond]
 * link:EZB[EZB] 
 
 == Bank ist nicht gleich Bank
