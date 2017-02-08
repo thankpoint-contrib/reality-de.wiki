@@ -8,7 +8,8 @@ ____
 Erst wenn der letzte Baum gerodet, der letzte Fluss vergiftet, der letzte Fisch gefangen ist, werdet Ihr merken, dass man Geld nicht essen kann.
 ____
 
-AKTUELL: https://www.campact.de/glyphosat/buergerinitiative/widget/[STOP Glyphosat]
+''' 
+*AKTUELL:* https://www.campact.de/glyphosat/buergerinitiative/widget/[STOP Glyphosat]
 
 == Warum zerstören wir unseren wunderbaren Planeten?
 
