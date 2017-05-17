@@ -30,6 +30,7 @@ Prüfen Sie folgende Medien auf ihre Berichterstattung und erwägen Sie bei Gefa
 
 * http://kenfm.de/[KenFm]
 * http://www.nachdenkseiten.de/[NachDenkSeiten]
+* https://correctiv.org/[Correctiv] (siehe auch https://www.heise.de/tp/features/Facebook-Wahrheitspruefer-Correctiv-verstrickt-sich-in-Widersprueche-3605916.html[Facebook-"Wahrheitsprüfer" Correctiv verstrickt sich in Widersprüche])
 * http://www.neopresse.com/[NeoPresse]
 * https://theintercept.com/[The Intercept]
 * http://griechenlandsoli.com/[Griechenlandsolidarität]
