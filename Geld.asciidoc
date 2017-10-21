@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Geld
 
 [quote, Henry Ford (1863 – 1947), http://de.wikiquote.org/wiki/Henry_Ford]
