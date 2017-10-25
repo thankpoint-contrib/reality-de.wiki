@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Medien
 
 [quote, John Swinton (1829 – 1901), http://de.wikipedia.org/wiki/John_Swinton]
