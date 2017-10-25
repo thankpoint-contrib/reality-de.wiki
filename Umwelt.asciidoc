@@ -1,7 +1,7 @@
-= Umwelt
-
 :toc:
 toc::[]
+
+= Umwelt
 
 [quote, Cree Indianer, http://de.wikipedia.org/wiki/Weissagung_der_Cree]
 ____
