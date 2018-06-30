@@ -8,16 +8,18 @@ ____
 '''
 Sie haben erkannt in was für einer Welt wir leben? Sie möchten wissen, wie sie selbst zur Verbesserung beitragen können?
 
-* Denken Sie positiv! 
-* Entscheiden Sie sich immer für den Frieden.
-* Bilden Sie sich ihre eigene Meinung. Misstrauen Sie den Medien aber auch den link:Verschwoerung["Verschwörern"].
-* Sprechen und diskutieren Sie mit anderen.
-* Nutzen Sie ihre Stimme! Unterstützen Sie Petitionen z.B. bei https://www.campact.de/[Campact].
-* Welchseln Sie ihre link:Bank[]
-* Sie haben Macht! Hinterfragen Sie wo Sie link:Konsum[einkaufen]. Kaufen Sie fair und regional.
-* Es gibt viele gute Projekte, Ideen und Lösungen! Unterstützen Sie link:Geld#alternativen[alternative Währungen].
-
-Besuchen Sie http://www.pax-terra-musica.de/[Pax Terra Musica]!
+* Denke positiv! 
+* Entscheide Dich immer für den Frieden.
+* Bilde Deine eigene Meinung. Misstraue den Medien aber auch den link:Verschwoerung["Verschwörern"].
+* Sprich und diskutier mit anderen.
+* Nutze Deine Stimme! Unterstütze Petitionen z.B. bei https://www.campact.de/[Campact].
+* Wechsele Deine link:Bank[]
+* Du hast die Macht! Hinterfrage wo und was Du link:Konsum[einkaufst]. Kaufe fair und regional.
+* Es gibt viele gute Projekte, Ideen und Lösungen - Mach mit!
+* Vernetzte Dich mit anderen, die die Welt verbessern wollen.
+* Unterstütze link:Geld#alternativen[alternative Währungen].
+* Engagiere Dich für den Friden: https://www.kulturdesfriedens.de/
+* Besuche http://www.pax-terra-musica.de/[Pax Terra Musica]!
 
 [quote, Bertold Brecht (1898 - 1956), http://gutezitate.com/zitat/167435]
 ____
