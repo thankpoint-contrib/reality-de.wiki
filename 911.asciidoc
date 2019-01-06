@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Anschläge vom 11. September 2001
 
 [quote, Bertold Brecht (1898 - 1956), http://www.gratis-spruch.de/sprueche/id/20161]
