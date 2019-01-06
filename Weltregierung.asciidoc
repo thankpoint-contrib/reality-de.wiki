@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Weltregierung?
 
 Wer regiert eigentlich die Welt?
@@ -16,3 +19,7 @@ Bei solchen Themen muss man natürlich sehr gut aufpassen zwischen Mainstream un
 * link:AtlantikBruecke[Atlantik Brücke]
 * link:Bilderberger[]
 * link:Personen[Liste einflussreicher Personen]
+
+== Musik
+
+* https://www.youtube.com/watch?v=J1wbUUnPUB0[die bandbreite:Die Mafia]
